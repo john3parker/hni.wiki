@@ -26,7 +26,7 @@ View this [move](ui-designs/sms-workflow.mp4)of how our designers envision the S
 * [Client CRUD Panels](ui-designs/admin-panels/transactional/client_crud.pdf)
 
 ## Website Landing Pages
-![HNI Landing pages](ui-designs/website/assets/hni-landing-page.jpg)
+![HNI Landing pages](ui-designs/website/hni-landing-page.jpg)
 
 ### Assets
 #### Backgrounds
