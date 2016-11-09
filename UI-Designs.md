@@ -15,15 +15,15 @@ View this [move](ui-designs/sms-workflow.mp4)of how our designers envision the S
 
 ## Administrative Panels
 ### User Work Flows
-*[Volunteer Registration](ui-designs/admin-panels/volunteer_registration.pdf)
-*[Volunteer Order Flow](ui-designs/admin-panels/volunteer_order.pdf)
-*[Administration Order Flow](ui-designs/admin-panels/admin_order_placement.pdf)
+* [Volunteer Registration](ui-designs/admin-panels/volunteer_registration.pdf)
+* [Volunteer Order Flow](ui-designs/admin-panels/volunteer_order.pdf)
+* [Administration Order Flow](ui-designs/admin-panels/admin_order_placement.pdf)
 
 ### CRUD Operations
 
-*[Volunteer CRUD Panels](ui-designs/admin-panels/transactional/volunteer_crud.pdf)
-*[Organization CRUD Panels](ui-designs/admin-panels/transactional/org_crud.pdf)
-*[Client CRUD Panels](ui-designs/admin-panels/transactional/client_crud.pdf)
+* [Volunteer CRUD Panels](ui-designs/admin-panels/transactional/volunteer_crud.pdf)
+* [Organization CRUD Panels](ui-designs/admin-panels/transactional/org_crud.pdf)
+* [Client CRUD Panels](ui-designs/admin-panels/transactional/client_crud.pdf)
 
 ## Website Landing Pages
 ![HNI Landing pages](ui-designs/website/assets/hni-landing-page.jpg)
@@ -46,14 +46,16 @@ Plate: ![Plate](ui-designs/website/assets/icons/plate.png)
 Text to Donate: ![Text to Donate](ui-designs/website/assets/icons/text_to_donate.png)
 
 #### Logos
-* Hunger Not Impossible: ![Samaritan Community Center](ui-designs/website/assets/logos/hni.png)
-* Samaritan Community Center: ![Samaritan Community Center](ui-designs/website/assets/logos/samaritan.png)
-* The Manna Center: ![The Manna Center](ui-designs/website/assets/logos/manna_center.png)
-* Genesis House: ![Genesis House](ui-designs/website/assets/logos/genesis_house.png)
-* Teen Action & Support Center: ![Teen Action & Support Center](ui-designs/website/assets/logos/tasc.png)
-* NWA Women’s Shelter: ![NWA Women’s Shelter](ui-designs/website/assets/logos/nwa_womens_shelter.png)
-* 7 Hills: ![7 Hills](ui-designs/website/assets/logos/7_hills.png)
-* Care Community Center: ![Care Community Center](ui-designs/website/assets/logos/care.png)
+| NGO Name | Logo |
+| -------- | ---- |
+| Hunger Not Impossible | ![Samaritan Community Center](ui-designs/website/assets/logos/hni.png) |
+| Samaritan Community Center | ![Samaritan Community Center](ui-designs/website/assets/logos/samaritan.png) |
+| The Manna Center | ![The Manna Center](ui-designs/website/assets/logos/manna_center.png) |
+| Genesis House | ![Genesis House](ui-designs/website/assets/logos/genesis_house.png) |
+| Teen Action & Support Center | ![Teen Action & Support Center](ui-designs/website/assets/logos/tasc.png) |
+| NWA Women’s Shelter | ![NWA Women’s Shelter](ui-designs/website/assets/logos/nwa_womens_shelter.png) |
+| 7 Hills | ![7 Hills](ui-designs/website/assets/logos/7_hills.png) |
+| Care Community Center | ![Care Community Center](ui-designs/website/assets/logos/care.png) |
 
 #### Social Media
 * Facebook: ![Facebook](ui-designs/website/assets/social-media/facebook.png)
