@@ -2,11 +2,10 @@ We plan to have 2 user interfaces both of which have gone through extensive desi
 
 ## SMS
 
-This is the primary interface a user of need will use to interact with the system and create orders for meals.
+This is the primary interface a user of need will use to interact with the system and create orders for meals. The movie is an interactive SMS workflow concept envisioned by our designers.
 
-[SMS Workflow Conceptual Overview](ui-designs/sms-workflow1.png)
-
-View this [move](ui-designs/sms-workflow.mp4)of how our designers envision the SMS workflow working.
+* [SMS Workflow Conceptual Overview](ui-designs/sms-workflow1.png)
+* [Movie of SMS workflow](ui-designs/sms-workflow.mp4)
 
 ## User Flow Maps
 * [NGO Volunteer](ui-designs/user-flow-maps/ngo_volunteer_flow.png)
