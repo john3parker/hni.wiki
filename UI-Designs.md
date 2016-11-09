@@ -30,25 +30,29 @@ View this [move](ui-designs/sms-workflow.mp4)of how our designers envision the S
 
 ### Assets
 #### Backgrounds
-About Gradient: ![About Gradient](ui-designs/website/assets/backgrounds/about_gradient.png)
-Donate Gradient: ![Donate Gradient](ui-designs/website/assets/backgrounds/donate_gradient.png)
-Hero: ![Hero](ui-designs/website/assets/backgrounds/hero.jpg)
-Image: ![Image graphic](ui-designs/website/assets/backgrounds/img2.jpg)
-Image: ![Image graphic](ui-designs/website/assets/backgrounds/img3.jpg)
-NGO Logo Gradient: ![NGO Logo Gradient](ui-designs/website/assets/backgrounds/ngo_logo_gradient.jpg)
+| Background | Image |
+| ---------- | ----- |
+| About Gradient | ![About Gradient](ui-designs/website/assets/backgrounds/about_gradient.png) |
+| Donate Gradient | ![Donate Gradient](ui-designs/website/assets/backgrounds/donate_gradient.png) |
+| Hero | ![Hero](ui-designs/website/assets/backgrounds/hero.jpg) |
+| Image | ![Image graphic](ui-designs/website/assets/backgrounds/img2.jpg) |
+| Image | ![Image graphic](ui-designs/website/assets/backgrounds/img3.jpg) |
+| NGO Logo Gradient | ![NGO Logo Gradient](ui-designs/website/assets/backgrounds/ngo_logo_gradient.jpg) |
 
 #### Icons
-Get Involved: ![Get Involved](ui-designs/website/assets/icons/get_involved.png)
-Bow It Works 1: ![How It Works](ui-designs/website/assets/icons/how_it_works1.png)
-How It Works 2: ![How It Works](ui-designs/website/assets/icons/how_it_works2.png)
-How It Works 3: ![How It Works](ui-designs/website/assets/icons/how_it_works3.png)
-Plate: ![Plate](ui-designs/website/assets/icons/plate.png)
-Text to Donate: ![Text to Donate](ui-designs/website/assets/icons/text_to_donate.png)
+| Name | Icon |
+| ---- | ---- |
+| Get Involved | ![Get Involved](ui-designs/website/assets/icons/get_involved.png) |
+| Bow It Works 1 | ![How It Works](ui-designs/website/assets/icons/how_it_works1.png) |
+| How It Works 2 | ![How It Works](ui-designs/website/assets/icons/how_it_works2.png) |
+| How It Works 3 | ![How It Works](ui-designs/website/assets/icons/how_it_works3.png) |
+| Plate | ![Plate](ui-designs/website/assets/icons/plate.png) |
+| Text to Donate | ![Text to Donate](ui-designs/website/assets/icons/text_to_donate.png) |
 
 #### Logos
 | NGO Name | Logo |
 | -------- | ---- |
-| Hunger Not Impossible | ![Samaritan Community Center](ui-designs/website/assets/logos/hni.png) |
+| Hunger Not Impossible | ![Hunger Not Impossible](ui-designs/website/assets/logos/hni.png) |
 | Samaritan Community Center | ![Samaritan Community Center](ui-designs/website/assets/logos/samaritan.png) |
 | The Manna Center | ![The Manna Center](ui-designs/website/assets/logos/manna_center.png) |
 | Genesis House | ![Genesis House](ui-designs/website/assets/logos/genesis_house.png) |
@@ -58,8 +62,10 @@ Text to Donate: ![Text to Donate](ui-designs/website/assets/icons/text_to_donate
 | Care Community Center | ![Care Community Center](ui-designs/website/assets/logos/care.png) |
 
 #### Social Media
-* Facebook: ![Facebook](ui-designs/website/assets/social-media/facebook.png)
-* Instagram: ![Facebook](ui-designs/website/assets/social-media/instagram.png)
-* Twitter: ![Facebook](ui-designs/website/assets/social-media/twitter.png)
-* Website: ![Facebook](ui-designs/website/assets/social-media/website.png)
+| Social Media | Logo |
+| ------------ | ---- |
+| Facebook | ![Facebook](ui-designs/website/assets/social-media/facebook.png) |
+| Instagram | ![Facebook](ui-designs/website/assets/social-media/instagram.png) |
+| Twitter | ![Facebook](ui-designs/website/assets/social-media/twitter.png) |
+| Website | ![Facebook](ui-designs/website/assets/social-media/website.png) |
 
