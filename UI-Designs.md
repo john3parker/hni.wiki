@@ -15,16 +15,15 @@ View this [move](ui-designs/sms-workflow.mp4)of how our designers envision the S
 
 ## Administrative Panels
 ### User Work Flows
-
-[Volunteer Registration](ui-designs/admin-panels/volunteer_registration.pdf)
-[Volunteer Order Flow](ui-designs/admin-panels/volunteer_order.pdf)
-[Administration Order Flow](ui-designs/admin-panels/admin_order_placement.pdf
+*[Volunteer Registration](ui-designs/admin-panels/volunteer_registration.pdf)
+*[Volunteer Order Flow](ui-designs/admin-panels/volunteer_order.pdf)
+*[Administration Order Flow](ui-designs/admin-panels/admin_order_placement.pdf)
 
 ### CRUD Operations
 
-[Volunteer CRUD Panels](ui-designs/admin-panels/transactional/volunteer_crud.pdf)
-[Organization CRUD Panels](ui-designs/admin-panels/transactional/org_crud.pdf)
-[Client CRUD Panels](ui-designs/admin-panels/transactional/client_crud.pdf)
+*[Volunteer CRUD Panels](ui-designs/admin-panels/transactional/volunteer_crud.pdf)
+*[Organization CRUD Panels](ui-designs/admin-panels/transactional/org_crud.pdf)
+*[Client CRUD Panels](ui-designs/admin-panels/transactional/client_crud.pdf)
 
 ## Website Landing Pages
 ![HNI Landing pages](ui-designs/website/assets/hni-landing-page.jpg)
