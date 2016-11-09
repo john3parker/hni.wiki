@@ -9,9 +9,9 @@ This is the primary interface a user of need will use to interact with the syste
 View this [move](ui-designs/sms-workflow.mp4)of how our designers envision the SMS workflow working.
 
 ## User Flow Maps
-![NGO Volunteer](ui-designs/user-flow-maps/ngo_volunteer_flow.png)
-![NGO Administrator](ui-designs/user-flow-maps/ngo_admin_flow.png)
-![HNI Administrator](ui-designs/user-flow-maps/admin_flow.png)
+[NGO Volunteer](ui-designs/user-flow-maps/ngo_volunteer_flow.png)
+[NGO Administrator](ui-designs/user-flow-maps/ngo_admin_flow.png)
+[HNI Administrator](ui-designs/user-flow-maps/admin_flow.png)
 
 ## Administrative Panels
 ### User Work Flows
